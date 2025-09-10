@@ -1,0 +1,167 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  
+  body {
+    line-height: 1.6;
+    color: #333;
+    background: #fdfdfd;
+  }
+  
+  /* Header */
+  header {
+    background: brown;
+    color: white;
+    padding: 10px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+  }
+  
+  header .container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .logo {
+    height: 60px;
+  }
+  
+  nav ul {
+    list-style: none;
+    display: flex;
+  }
+  
+  nav ul li {
+    margin-left: 20px;
+  }
+  
+  nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: color 0.3s;
+  }
+  
+  nav ul li a.active,
+  nav ul li a:hover {
+    color: lightblue;
+  }
+  
+  /* Hero Section */
+  .hero {
+    background: url("tshback.png") no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding-top: 80px;
+  }
+  
+  .hero .overlay {
+    background: rgba(0,0,0,0.6);
+    padding: 30px;
+    border-radius: 10px;
+  }
+  
+  /* Sections */
+  .section {
+    padding: 100px 20px;
+    width: 90%;
+    margin: auto;
+  }
+  
+  .section h2 {
+    color: brown;
+    margin-bottom: 20px;
+  }
+  
+  .section ul {
+    list-style: disc inside;
+  }
+  
+  /* Contact Form & Info */
+  .contact-container {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+  
+  form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+  }
+  
+  form input,
+  form textarea,
+  form button {
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+  }
+  
+  form button {
+    background: brown;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+  
+  form button:hover {
+    background: darkblue;
+  }
+  
+  .contact-info {
+    flex: 1;
+    max-width: 400px;
+  }
+  
+  .contact-info p {
+    margin: 15px 0;
+    display: flex;
+    align-items: center;
+  }
+  
+  .contact-info img {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+  }
+  
+  /* Social Icons */
+  .follow .social-icons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+  }
+  
+  .follow .social-icons img {
+    width: 40px;
+    height: 40px;
+    transition: transform 0.3s;
+  }
+  
+  .follow .social-icons img:hover {
+    transform: scale(1.2);
+  }
+  
+  /* Footer */
+  footer {
+    background: darkblue;
+    color: white;
+    text-align: center;
+    padding: 15px;
+  }
